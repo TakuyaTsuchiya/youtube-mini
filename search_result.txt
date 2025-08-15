@@ -1,0 +1,10 @@
+=== 出力ファイル検索結果 ===
+現在の作業ディレクトリ: C:\Users\user04\Desktop\faith_autocall_contract
+
+検索パターン: *0716*フェイス_契約者*.csv
+
+CSVファイル (2個):
+  ✅ filtered_kakuden.csv (4,671,287 bytes, 2025-07-16 11:32:06.682121)
+  ✅ template.csv (321 bytes, 2025-06-30 14:37:30.750313)
+
+=== 検索完了 ===

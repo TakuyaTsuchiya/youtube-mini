@@ -1,0 +1,13 @@
+[TimeOut_Settings]
+TimeOut1=3 1 1000
+TimeOut2=5 1 2000
+TimeOut3=10 2 3000
+TimeOut4=15 3 3000
+TimeOut5=30 4 5000
+TimeOut6=60 3 14000
+TimeOut7=90 4 17000
+
+DefaultTimeOut=TimeOut3
+
+[ModuleVer]
+Version=2
